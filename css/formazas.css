@@ -1,0 +1,16 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: auto;
+    width: 1000px;
+}
+img {
+    width: 100%;
+    
+}
+
+a {
+    font-family: 'Courier New', Courier, monospace;
+}
